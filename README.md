@@ -1,102 +1,136 @@
-# 🧠 AutoTumorAI: Automated Kidney Tumor Detection from CT Scans
+# 🧠 KidneyVisionAI
 
-## 🚀 Overview
-
-**AutoTumorAI** is a deep learning-based solution to assist radiologists and healthcare professionals in detecting **kidney tumors** from **CT scan images**. It aims to reduce diagnostic delays by providing **automated, accurate, and fast predictions** using a trained VGG16 model via **transfer learning**.
-
-This project features a complete **ML pipeline**, integrates **MLOps tools** like **DVC**, **MLflow**, and **DagsHub** for versioning and experiment tracking, and includes a **Flask web application** for real-time tumor detection.
+An AI-powered kidney tumor detection system built using Deep Learning, Flask, and MLOps tools. This application analyzes CT scan images and predicts the presence of kidney tumors with high accuracy.
 
 ---
 
-## 🎯 Objective
+## 🚀 Project Overview
 
-Address the challenge of time-consuming and error-prone kidney tumor diagnoses by:
-- Automating detection from CT scan images.
-- Improving accuracy and reproducibility using MLOps practices.
-- Providing a simple web interface for live predictions.
+KidneyVisionAI is a medical imaging project developed to assist in early kidney tumor detection using Convolutional Neural Networks and Transfer Learning techniques.
 
----
-
-## 🧰 Tech Stack
-
-| Category              | Tools / Frameworks                                  |
-|----------------------|------------------------------------------------------|
-| Programming Language  | Python                                              |
-| Deep Learning         | TensorFlow, VGG16 (Transfer Learning)               |
-| Version Control       | Git, DVC (Data Version Control)                     |
-| Experiment Tracking   | MLflow                                              |
-| Collaboration         | DagsHub                                             |
-| Web Application       | Flask                                               |
+The project uses a pretrained VGG16 model along with TensorFlow to classify CT scan images and provide real-time predictions through a Flask web application.
 
 ---
 
-## 📈 Results
+## ✨ Features
 
-- ✅ **Achieved Accuracy:** **86%** on the validation dataset.
-- 🧪 Demonstrated strong generalization performance on unseen CT scan images.
-- 📦 Fully reproducible with pipeline versioning and experiment logging.
-
----
-
-## 🧪 ML Pipeline Components
-
-1. **Data Ingestion** – Structured folder-based dataset (train/test).
-2. **Data Versioning** – Managed using **DVC** with remote storage via **DagsHub**.
-3. **Model Building** – Based on **VGG16** with custom layers.
-4. **Model Training** – Fine-tuned and evaluated using TensorFlow.
-5. **Experiment Tracking** – Logged metrics and parameters with **MLflow**.
-6. **Model Evaluation** – Assessed using accuracy and confusion matrix.
-7. **Web Deployment** – Real-time prediction via a Flask-based interface.
+- 🔍 Kidney tumor detection from CT scan images
+- 🧠 Deep Learning model using VGG16 Transfer Learning
+- 🌐 Flask-based web application
+- 📊 MLflow experiment tracking
+- 📁 DVC pipeline integration
+- ⚡ Real-time image prediction
+- 📈 Reproducible ML workflow
 
 ---
 
-## 🖥️ Web App Demo
+## 🛠️ Tech Stack
 
-The web interface allows users to:
-- Upload CT scan images.
-- Receive tumor/no-tumor predictions in real time.
-
----
-
-## 📁 Folder Structure
-```
-AutoTumorAI/
-│
-├── data/                   # CT Scan Images (managed by DVC)
-├── src/                    # Model training, evaluation, and utils
-├── templates/              # HTML templates for Flask app
-├── static/                 # CSS and JS files
-├── app.py                  # Flask application
-├── dvc.yaml                # DVC pipeline definition
-├── params.yaml             # Model and training configuration
-├── README.md               # Project documentation
-└── requirements.txt        # Required dependencies
-```
+| Technology | Usage |
+|------------|-------|
+| Python | Programming Language |
+| TensorFlow | Deep Learning |
+| VGG16 | Transfer Learning Model |
+| Flask | Web Framework |
+| DVC | Data Version Control |
+| MLflow | Experiment Tracking |
+| NumPy & Pandas | Data Processing |
 
 ---
 
-## 🛠️ Installation
+## 📂 Project Structure
 
 ```bash
-# Clone the repository
-git clone https://github.com/dipti-55/AutoTumorAI.git
-cd AutoTumorAI
+KidneyVisionAI/
+│
+├── config/                # Configuration files
+├── model/                 # Trained model files
+├── src/                   # Source code
+├── templates/             # Frontend templates
+├── app.py                 # Flask application
+├── main.py                # Training pipeline
+├── dvc.yaml               # DVC pipeline
+├── requirements.txt       # Dependencies
+├── setup.py               # Package setup
+└── README.md              # Documentation
+```
 
-# Create a virtual environment
+---
+
+## ⚙️ Installation
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/Adarshrai324/KidneyVisionAI.git
+cd KidneyVisionAI
+```
+
+---
+
+### 2️⃣ Create Virtual Environment
+
+```bash
 python -m venv venv
-source venv/bin/activate  # or venv\Scripts\activate on Windows
+```
 
-# Install dependencies
+Activate environment:
+
+#### Windows
+```bash
+venv\Scripts\activate
+```
+
+#### Mac/Linux
+```bash
+source venv/bin/activate
+```
+
+---
+
+### 3️⃣ Install Dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-# Run the app
+---
+
+### 4️⃣ Run Application
+
+```bash
 python app.py
 ```
 
 ---
 
-## 📌 Future Improvements
+## 📊 Model Performance
 
-* Expand to multi-class tumor classification.
-* Integrate user authentication for clinical usage.
-* Deploy on cloud (Heroku, AWS, etc.).
+- ✅ Validation Accuracy: ~86%
+- ✅ Real-time prediction support
+- ✅ Transfer learning for improved performance
+
+---
+
+## 🌐 Future Improvements
+
+- Multi-class tumor classification
+- Cloud deployment
+- Better UI/UX
+- User authentication system
+- Medical report generation
+
+---
+
+## 👨‍💻 Author
+
+**Adarsh Rai**
+
+GitHub:  
+https://github.com/Adarshrai324
+
+---
+
+## 📌 Note
+
+This project is developed for educational and learning purposes in the field of AI-powered medical imaging and MLOps.
