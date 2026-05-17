@@ -10,10 +10,12 @@ with open("README.md", "r", encoding="utf-8") as f:
 
 __version__ = "0.1.0"
 
-REPO_NAME = "Automated-Tumor-Detection"
-AUTHOR_USER_NAME = "dipti-55"
+REPO_NAME = "KidneyVisionAI"
+AUTHOR_USER_NAME = "Adarshrai324"
 SRC_REPO = "Classifier"
-AUTHOR_EMAIL = "dipti1010.singh@gmail.com"
+AUTHOR_EMAIL = "Kartik0011223300@gmail.com"
+
+
 
 
 setuptools.setup(
